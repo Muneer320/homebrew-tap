@@ -1,8 +1,8 @@
 class Klicky < Formula
   desc "Mechanical keyboard sounds for desktop sessions"
   homepage "https://klicky.muneer320.tech/"
-  url "https://github.com/Muneer320/klicky/releases/download/v0.7.0/klicky-0.7.0-source.tar.gz"
-  sha256 "7b66ba231fef19bbc0a7c09843f90e989a0b77731f9983285a7cb893cc0c1577"
+  url "https://github.com/Muneer320/klicky/releases/download/v0.8.0/klicky-0.8.0-source.tar.gz"
+  sha256 "57af705a44433ebba6e080160690b68b5af4601ab52d8d88dd8d3c5d0c7dcf7d"
   license "MIT"
 
   depends_on "rust" => :build
@@ -38,10 +38,12 @@ class Klicky < Formula
         brew services start muneer320/tap/klicky
         klicky service enable
 
-      macOS requires Accessibility permission for:
+      If typing is silent, allow Input Monitoring for:
         #{opt_libexec}/bin/klicky
-      Allow it in System Settings > Privacy & Security > Accessibility,
-      then run: klicky service start
+      Check System Settings > Privacy & Security > Input Monitoring.
+      If macOS also requests Accessibility, allow that same executable.
+      Some macOS versions show Device Control and Data Access instead.
+      Then run: klicky service start
 
       For a confirmed update that restores playback state: klicky update
       For manual upgrades, stop the daemon with: klicky service stop

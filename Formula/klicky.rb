@@ -1,8 +1,8 @@
 class Klicky < Formula
   desc "Mechanical keyboard sounds for desktop sessions"
   homepage "https://klicky.muneer320.tech/"
-  url "https://github.com/Muneer320/klicky/releases/download/v0.8.0/klicky-0.8.0-source.tar.gz"
-  sha256 "57af705a44433ebba6e080160690b68b5af4601ab52d8d88dd8d3c5d0c7dcf7d"
+  url "https://github.com/Muneer320/klicky/releases/download/v0.9.0/klicky-0.9.0-source.tar.gz"
+  sha256 "b7147e1fdb011529043fe9bb1d513c72432c0451e056e6586a3e973cba9af71a"
   license "MIT"
 
   depends_on "rust" => :build
